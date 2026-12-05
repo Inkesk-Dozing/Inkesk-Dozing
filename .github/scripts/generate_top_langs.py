@@ -64,7 +64,7 @@ def fetch_all_repos():
         if len(data) < 100:
             break
         page += 1
-    return [r["full_name"] for r in repos if not r.get("archived")]
+    return [r["full_name"] for r in repos if not r.get("archived") and not r.get("fork")]
 
 
 def fetch_repo_langs(full_name):
