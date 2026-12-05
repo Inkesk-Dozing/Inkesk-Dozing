@@ -43,9 +43,21 @@ def gh_get(url):
 def fetch_all_repos():
     repos = []
     page = 1
+    use_public_fallback = not bool(os.environ.get("PAT_TOKEN"))
     while True:
-        url = f"https://api.github.com/user/repos?per_page=100&page={page}&affiliation=owner,collaborator,organization_member"
-        data, _ = gh_get(url)
+        if use_public_fallback:
+            url = f"https://api.github.com/users/inkesk-dozing/repos?per_page=100&page={page}"
+        else:
+            url = f"https://api.github.com/user/repos?per_page=100&page={page}&affiliation=owner,collaborator,organization_member"
+        try:
+            data, _ = gh_get(url)
+        except Exception:
+            if not use_public_fallback:
+                use_public_fallback = True
+                page = 1
+                repos = []
+                continue
+            raise
         if not data:
             break
         repos.extend(data)
