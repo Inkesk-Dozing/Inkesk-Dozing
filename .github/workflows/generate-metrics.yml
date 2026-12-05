@@ -120,9 +120,15 @@ jobs:
           }
 
           download_with_fallback "$URL_STATS_PRIMARY" "$URL_STATS_FALLBACK" "Assets/github-stats.svg"
-          download_with_fallback "$URL_LANGS_PRIMARY" "$URL_LANGS_FALLBACK" "Assets/top-languages.svg"
           download_with_fallback "$URL_GRAPH_PRIMARY" "$URL_GRAPH_FALLBACK" "Assets/github-activity-graph.svg"
           download_with_fallback "$URL_TROPHIES_PRIMARY" "$URL_TROPHIES_FALLBACK" "Assets/github-trophies.svg"
+
+      - name: Generate All-Repo Top Languages SVG (Public, Private & Orgs)
+        env:
+          PAT_TOKEN: ${{ secrets.PAT_TOKEN }}
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          OUT_PATH: Assets/top-languages.svg
+        run: python3 .github/scripts/generate_top_langs.py
 
       - name: Process Monotonic Profile Views Counter & State Storage
         run: |
