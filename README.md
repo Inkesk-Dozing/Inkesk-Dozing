@@ -279,19 +279,13 @@ We incubate and steer independent research subsidiaries dedicated to OSKA and au
 <!-- Table for rest metrics -->
 <table align="center" width="100%" cellpadding="10" border="0">
   <tr>
-    <!-- Left Column: GitHub Metrics (spans 2 rows) -->
-    <td align="center" width="50%" valign="middle" rowspan="2">
+    <!-- Left Column: GitHub Metrics -->
+    <td align="center" width="50%" valign="middle">
       <img src="https://raw.githubusercontent.com/inkesk-dozing/Github-Metrics/main/github-metrics.svg" alt="Github Metrics" width="100%" />
     </td>
-    <!-- Right Column - Top Row: GitHub Stats -->
+    <!-- Right Column: GitHub Stats -->
     <td align="center" width="50%" valign="middle">
       <img src="https://raw.githubusercontent.com/inkesk-dozing/inkesk-dozing/metrics/Assets/github-stats.svg" alt="Inkesk Stats" width="100%" />
-    </td>
-  </tr>
-  <tr>
-    <!-- Right Column - Bottom Row: Top Languages -->
-    <td align="center" width="50%" valign="middle">
-      <img src="https://raw.githubusercontent.com/inkesk-dozing/inkesk-dozing/metrics/Assets/top-languages.svg" alt="Top Languages" width="100%" />
     </td>
   </tr>
 
