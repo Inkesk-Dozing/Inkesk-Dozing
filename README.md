@@ -8,7 +8,7 @@
 <h1>Hi, I'm Harsh Dev Jha (Inkesk-Dozing) 👋</h1>
 
 <p>
-  <strong>Founder @ <a href="https://eozka.com">eOzka</a></strong> | OSS: @microsoft, @nvidia, @cloudflare, @sympy, @ML4SCI, @linuxfoundation<br/>
+  <strong>Founder @ <a href="https://eozka.com">eOzka</a></strong> | OSS: <a href="https://github.com/microsoft">@microsoft</a>, <a href="https://github.com/NVIDIA">@nvidia</a>, <a href="https://github.com/cloudflare">@cloudflare</a>, <a href="https://github.com/sympy">@sympy</a>, <a href="https://github.com/ML4SCI">@ML4SCI</a>, <a href="https://github.com/linuxfoundation">@linuxfoundation</a><br/>
   <sub>Shipping open-source dev tools, Chrome extensions &amp; distributed systems. Follow for new releases or jump into an issue to collaborate.</sub>
 </p>
 
