@@ -32,7 +32,7 @@
 
 <hr width="60%"/>
 
-<p><em>"Coding systems, questioning existence, and crafting meaning, one commit at a time, as existence merges back into my branch."</em></p>
+<p><em>"Coding systems, questioning existence, crafting meaning, as existence merges into my branch."</em></p>
 
 <a href="https://git.io/typing-svg">
   <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=21&duration=3000&pause=1000&color=C7D6D9F3&background=FFE7C800&center=true&vCenter=true&random=true&width=435&lines=Why+must+I+fret+for+i+don't+exist%2C;+I+Just+Am+~" alt="Typing SVG_1" />
