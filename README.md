@@ -44,62 +44,62 @@ OSKA is my trail, ØSKA is its echo.<br>Every glitch, every module, every signal
 <table width="100%" cellpadding="10" cellspacing="8" border="0">
   <tr>
     <td width="33%" valign="top" bgcolor="#0d1117" style="border: 1px solid #30363d; border-radius: 8px; padding: 12px;">
-      <h4>🧭 N.A.V.R.A.A.H</h4>
+      <h4><a href="https://github.com/Inkesk-Dozing/N.A.V.R.A.A.H">🧭 N.A.V.R.A.A.H</a></h4>
       <p style="color: #8b949e; font-size: 12px;">Real-time TensorFlow object detection &amp; ultrasonic navigation on Raspberry Pi and Arduino.</p>
       <p>
         <img src="https://img.shields.io/badge/Python-3670A0?style=flat-square&logo=python&logoColor=ffdd54" />
         <img src="https://img.shields.io/badge/RPi-A22846?style=flat-square&logo=raspberrypi&logoColor=white" />
       </p>
-      <a href="https://github.com/Inkesk-Dozing/N.A.V.R.A.A.H"><img src="https://img.shields.io/badge/Repo-c56a90?style=flat-square&logo=github" alt="N.A.V.R.A.A.H" /></a>
+      <a href="https://github.com/Inkesk-Dozing/N.A.V.R.A.A.H"><img src="https://img.shields.io/github/stars/Inkesk-Dozing/N.A.V.R.A.A.H?style=flat-square&color=c56a90&logo=github" alt="N.A.V.R.A.A.H Stars" /></a>
     </td>
     <td width="33%" valign="top" bgcolor="#0d1117" style="border: 1px solid #30363d; border-radius: 8px; padding: 12px;">
-      <h4>🗂️ entab-D</h4>
+      <h4><a href="https://github.com/Inkesk-Dozing/entab-D">🗂️ entab-D</a></h4>
       <p style="color: #8b949e; font-size: 12px;">Manifest V3 Chrome extension to sort, group, and deduplicate 100+ browser tabs in &lt;50ms.</p>
       <p>
         <img src="https://img.shields.io/badge/JS-F7DF1E?style=flat-square&logo=javascript&logoColor=black" />
         <img src="https://img.shields.io/badge/MV3-4285F4?style=flat-square&logo=googlechrome&logoColor=white" />
       </p>
-      <a href="https://github.com/Inkesk-Dozing/entab-D"><img src="https://img.shields.io/badge/Repo-8A2BE2?style=flat-square&logo=github" alt="entab-D" /></a>
+      <a href="https://github.com/Inkesk-Dozing/entab-D"><img src="https://img.shields.io/github/stars/Inkesk-Dozing/entab-D?style=flat-square&color=8A2BE2&logo=github" alt="entab-D Stars" /></a>
     </td>
     <td width="33%" valign="top" bgcolor="#0d1117" style="border: 1px solid #30363d; border-radius: 8px; padding: 12px;">
-      <h4>⚡ LeetLogger</h4>
+      <h4><a href="https://github.com/Inkesk-Dozing/LeetLogger">⚡ LeetLogger</a></h4>
       <p style="color: #8b949e; font-size: 12px;">Chrome extension to sync and backfill LeetCode submissions to GitHub with original solve dates.</p>
       <p>
         <img src="https://img.shields.io/badge/TS-3178C6?style=flat-square&logo=typescript&logoColor=white" />
         <img src="https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB" />
       </p>
-      <a href="https://github.com/Inkesk-Dozing/LeetLogger"><img src="https://img.shields.io/badge/Repo-2ea44f?style=flat-square&logo=github" alt="LeetLogger" /></a>
+      <a href="https://github.com/Inkesk-Dozing/LeetLogger"><img src="https://img.shields.io/github/stars/Inkesk-Dozing/LeetLogger?style=flat-square&color=2ea44f&logo=github" alt="LeetLogger Stars" /></a>
     </td>
   </tr>
   <tr>
     <td width="33%" valign="top" bgcolor="#0d1117" style="border: 1px solid #30363d; border-radius: 8px; padding: 12px;">
-      <h4>🧠 MindSpace</h4>
+      <h4><a href="https://github.com/Inkesk-Dozing/MindSpace">🧠 MindSpace</a></h4>
       <p style="color: #8b949e; font-size: 12px;">Student burnout prediction dashboard using temporal sentiment analysis (Flask, React &amp; NLTK).</p>
       <p>
         <img src="https://img.shields.io/badge/TS-3178C6?style=flat-square&logo=typescript&logoColor=white" />
         <img src="https://img.shields.io/badge/Flask-000000?style=flat-square&logo=flask&logoColor=white" />
       </p>
-      <a href="https://github.com/Inkesk-Dozing/MindSpace"><img src="https://img.shields.io/badge/Repo-441350?style=flat-square&logo=github" alt="MindSpace" /></a>
+      <a href="https://github.com/Inkesk-Dozing/MindSpace"><img src="https://img.shields.io/github/stars/Inkesk-Dozing/MindSpace?style=flat-square&color=441350&logo=github" alt="MindSpace Stars" /></a>
       <a href="https://mindspace-sepia.vercel.app"><img src="https://img.shields.io/badge/Live-000000?style=flat-square&logo=vercel" alt="MindSpace Live" /></a>
     </td>
     <td width="33%" valign="top" bgcolor="#0d1117" style="border: 1px solid #30363d; border-radius: 8px; padding: 12px;">
-      <h4>🗄️ DOSS</h4>
+      <h4><a href="https://github.com/Inkesk-Dozing/DOSS">🗄️ DOSS</a></h4>
       <p style="color: #8b949e; font-size: 12px;">Distributed object storage with SHA-256 chunking, 3-node gRPC replication &amp; React console.</p>
       <p>
         <img src="https://img.shields.io/badge/Node-339933?style=flat-square&logo=nodedotjs&logoColor=white" />
         <img src="https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white" />
       </p>
-      <a href="https://github.com/Inkesk-Dozing/DOSS"><img src="https://img.shields.io/badge/Repo-0077B5?style=flat-square&logo=github" alt="DOSS" /></a>
+      <a href="https://github.com/Inkesk-Dozing/DOSS"><img src="https://img.shields.io/github/stars/Inkesk-Dozing/DOSS?style=flat-square&color=0077B5&logo=github" alt="DOSS Stars" /></a>
       <a href="https://doss-woad.vercel.app/"><img src="https://img.shields.io/badge/Live-000000?style=flat-square&logo=vercel" alt="DOSS Live" /></a>
     </td>
     <td width="33%" valign="top" bgcolor="#0d1117" style="border: 1px solid #30363d; border-radius: 8px; padding: 12px;">
-      <h4>🛡️ DIKE</h4>
+      <h4><a href="https://github.com/Inkesk-Dozing/DIKE">🛡️ DIKE</a></h4>
       <p style="color: #8b949e; font-size: 12px;">Distributed Idempotency Key Engine preventing duplicate actions across retries and glitches.</p>
       <p>
         <img src="https://img.shields.io/badge/TS-3178C6?style=flat-square&logo=typescript&logoColor=white" />
         <img src="https://img.shields.io/badge/Systems-FF4500?style=flat-square" />
       </p>
-      <a href="https://github.com/Inkesk-Dozing/DIKE"><img src="https://img.shields.io/badge/Repo-d4b23c?style=flat-square&logo=github" alt="DIKE" /></a>
+      <a href="https://github.com/Inkesk-Dozing/DIKE"><img src="https://img.shields.io/github/stars/Inkesk-Dozing/DIKE?style=flat-square&color=d4b23c&logo=github" alt="DIKE Stars" /></a>
     </td>
   </tr>
 </table>
