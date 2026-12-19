@@ -8,7 +8,7 @@
 <h1>Hi, I'm Harsh Dev Jha (Inkesk-Dozing) 👋</h1>
 
 <p>
-  <strong>Founder &amp; Chairperson @ <a href="https://eozka.com">eOzka</a></strong> | OSS Contributor (@microsoft, @nvidia, @cloudflare, @astropy, @sympy, @ML4SCI)<br/>
+  <strong>Founder @ <a href="https://eozka.com">eOzka</a></strong> | OSS: @microsoft, @nvidia, @cloudflare, @astropy, @sympy, @ML4SCI<br/>
   <sub>Shipping open-source dev tools, Chrome extensions &amp; distributed systems. Follow for new releases or jump into an issue to collaborate.</sub>
 </p>
 
