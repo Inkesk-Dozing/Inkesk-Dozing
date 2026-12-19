@@ -9,6 +9,8 @@
 
 **Founder & Chairperson @ [eOzka](https://eozka.com) · Open-Source Contributor (`@microsoft`, `@nvidia`, `@cloudflare`, `@astropy`, `@sympy`)**
 
+*Shipping open-source dev tools, Chrome extensions & distributed systems. Follow for new releases or jump into an issue to collaborate.*
+
 > *"Architecting systems, questioning existence, and forging meaning. One commit at a time, until existence itself merges back into my branch."*
 
 [![Typing SVG_1](https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=21&duration=3000&pause=1000&color=C7D6D9F3&background=FFE7C800&center=true&vCenter=true&random=true&width=435&lines=Why+must+I+fret+for+i+don't+exist%2C;+I+Just+Am+~)](https://git.io/typing-svg)
@@ -26,7 +28,9 @@ OSKA is my trail, ØSKA is its echo.<br>Every glitch, every module, every signal
 <div align="center">
   <img src="https://komarev.com/ghpvc/?username=inkesk-dozing&color=d4b23c&style=for-the-badge" alt="Profile Views" />
   &nbsp;
-  <img src="https://img.shields.io/github/followers/inkesk-dozing?style=for-the-badge&color=d4b23c&label=FOLLOWERS&labelColor=0d1117&v=3" alt="Followers" />
+  <a href="https://github.com/Inkesk-Dozing?tab=followers">
+    <img src="https://img.shields.io/github/followers/inkesk-dozing?style=for-the-badge&color=d4b23c&label=FOLLOW%20%40INKESK-DOZING&labelColor=0d1117&v=3" alt="Follow @Inkesk-Dozing" />
+  </a>
   &nbsp;
   <img src="https://raw.githubusercontent.com/inkesk-dozing/inkesk-dozing/metrics/Assets/repositories.svg" alt="Repositories" />
   <br/><br/>
