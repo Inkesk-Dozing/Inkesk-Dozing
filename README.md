@@ -7,7 +7,7 @@
 
 # Hi, I'm Harsh Dev Jha (`Inkesk-Dozing`) 👋
 
-**Founder & Chairperson @ [eOzka](https://eozka.com) · Open-Source Contributor (`@microsoft`, `@nvidia`, `@cloudflare`, `@astropy`, `@sympy`)**
+**Founder & Chairperson @ [eOzka](https://eozka.com) | Open-Source Contributor (`@microsoft`, `@nvidia`, `@cloudflare`, `@astropy`, `@sympy`)**
 
 *Shipping open-source dev tools, Chrome extensions & distributed systems. Follow for new releases or jump into an issue to collaborate.*
 
