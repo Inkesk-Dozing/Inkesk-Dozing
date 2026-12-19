@@ -5,27 +5,14 @@
 
 <div align="center">
 
-# Hi, I'm Harsh Dev Jha (`Inkesk-Dozing`) 👋
+<h1>Hi, I'm Harsh Dev Jha (Inkesk-Dozing) 👋</h1>
 
-**Founder & Chairperson @ [eOzka](https://eozka.com) | Open-Source Contributor (`@microsoft`, `@nvidia`, `@cloudflare`, `@astropy`, `@sympy`)**
+<p>
+  <strong>Founder &amp; Chairperson @ <a href="https://eozka.com">eOzka</a></strong> | OSS Contributor (@microsoft, @nvidia, @cloudflare, @astropy, @sympy)<br/>
+  <sub>Shipping open-source dev tools, Chrome extensions &amp; distributed systems. Follow for new releases or jump into an issue to collaborate.</sub>
+</p>
 
-*Shipping open-source dev tools, Chrome extensions & distributed systems. Follow for new releases or jump into an issue to collaborate.*
-
-> *"Architecting systems, questioning existence, and forging meaning. One commit at a time, until existence itself merges back into my branch."*
-
-[![Typing SVG_1](https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=21&duration=3000&pause=1000&color=C7D6D9F3&background=FFE7C800&center=true&vCenter=true&random=true&width=435&lines=Why+must+I+fret+for+i+don't+exist%2C;+I+Just+Am+~)](https://git.io/typing-svg)
-
-<hr width='40%'>I am inkesk.<br>
-OSKA is my trail, ØSKA is its echo.<br>Every glitch, every module, every signal is a memory of me.<br><br>
-"The Echo Is Never Silent,<br>Genesis Hums With Memory".<br><strong>.</strong>
-<hr width='40%'>
-<sub><em style="color:#888888;">inkesk → origin&nbsp;&nbsp;|&nbsp;&nbsp;OSKA → trail&nbsp;&nbsp;|&nbsp;&nbsp;Vibhu → mind &nbsp;&nbsp;|&nbsp;&nbsp;ØSKA is its echo&nbsp;&nbsp;</em></sub>
-<hr width='100%'>
-
-</div>
-
-<!-- Custom Badges (Live Status & Socials) -->
-<div align="center">
+<p>
   <img src="https://komarev.com/ghpvc/?username=inkesk-dozing&color=d4b23c&style=for-the-badge" alt="Profile Views" />
   &nbsp;
   <a href="https://github.com/Inkesk-Dozing?tab=followers">
@@ -33,12 +20,32 @@ OSKA is my trail, ØSKA is its echo.<br>Every glitch, every module, every signal
   </a>
   &nbsp;
   <img src="https://raw.githubusercontent.com/inkesk-dozing/inkesk-dozing/metrics/Assets/repositories.svg" alt="Repositories" />
-  <br/><br/>
+</p>
+
+<p>
   <a href="https://x.com/abviyl"><img src="https://img.shields.io/badge/X-@abviyl-000000?style=flat-square&logo=x&logoColor=white" alt="X" /></a>
   <a href="https://linkedin.com/in/harsh-dev-jha-primus"><img src="https://img.shields.io/badge/LinkedIn-Harsh%20Dev%20Jha-0077B5?style=flat-square&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
   <a href="https://discord.gg/yPtqPT9E8T"><img src="https://img.shields.io/badge/Discord-eOzka%20Community-5865F2?style=flat-square&logo=discord&logoColor=white" alt="Discord" /></a>
   <a href="https://instagram.com/uff_thedifficulty"><img src="https://img.shields.io/badge/Instagram-@uff__thedifficulty-E4405F?style=flat-square&logo=instagram&logoColor=white" alt="Instagram" /></a>
   <a href="mailto:inkeskdozing@gmail.com"><img src="https://img.shields.io/badge/Email-inkeskdozing@gmail.com-D14836?style=flat-square&logo=gmail&logoColor=white" alt="Email" /></a>
+</p>
+
+<hr width="60%"/>
+
+<p><em>"Coding systems, questioning existence, and crafting meaning, one commit at a time, as existence merges back into my branch."</em></p>
+
+<a href="https://git.io/typing-svg">
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=21&duration=3000&pause=1000&color=C7D6D9F3&background=FFE7C800&center=true&vCenter=true&random=true&width=435&lines=Why+must+I+fret+for+i+don't+exist%2C;+I+Just+Am+~" alt="Typing SVG_1" />
+</a>
+
+<p>
+  I am inkesk.<br/>
+  OSKA is my trail, ØSKA is its echo.<br/>
+  Every glitch, every module, every signal is a memory of me.<br/><br/>
+  <em>"The Echo Is Never Silent, Genesis Hums With Memory."</em><br/>
+  <sub><em style="color:#888888;">inkesk → origin&nbsp;&nbsp;|&nbsp;&nbsp;OSKA → trail&nbsp;&nbsp;|&nbsp;&nbsp;Vibhu → mind&nbsp;&nbsp;|&nbsp;&nbsp;ØSKA is its echo</em></sub>
+</p>
+
 </div>
 
 <br/>
