@@ -34,11 +34,11 @@ OSKA is my trail, ØSKA is its echo.<br>Every glitch, every module, every signal
   &nbsp;
   <img src="https://raw.githubusercontent.com/inkesk-dozing/inkesk-dozing/metrics/Assets/repositories.svg" alt="Repositories" />
   <br/><br/>
-  [![X](https://img.shields.io/badge/X-@abviyl-000000?style=flat-square&logo=x&logoColor=white)](https://x.com/abviyl)
-  [![LinkedIn](https://img.shields.io/badge/LinkedIn-Harsh%20Dev%20Jha-0077B5?style=flat-square&logo=linkedin&logoColor=white)](https://linkedin.com/in/harsh-dev-jha-primus)
-  [![Discord](https://img.shields.io/badge/Discord-eOzka%20Community-5865F2?style=flat-square&logo=discord&logoColor=white)](https://discord.gg/yPtqPT9E8T)
-  [![Instagram](https://img.shields.io/badge/Instagram-@uff__thedifficulty-E4405F?style=flat-square&logo=instagram&logoColor=white)](https://instagram.com/uff_thedifficulty)
-  [![Email](https://img.shields.io/badge/Email-inkeskdozing@gmail.com-D14836?style=flat-square&logo=gmail&logoColor=white)](mailto:inkeskdozing@gmail.com)
+  <a href="https://x.com/abviyl"><img src="https://img.shields.io/badge/X-@abviyl-000000?style=flat-square&logo=x&logoColor=white" alt="X" /></a>
+  <a href="https://linkedin.com/in/harsh-dev-jha-primus"><img src="https://img.shields.io/badge/LinkedIn-Harsh%20Dev%20Jha-0077B5?style=flat-square&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
+  <a href="https://discord.gg/yPtqPT9E8T"><img src="https://img.shields.io/badge/Discord-eOzka%20Community-5865F2?style=flat-square&logo=discord&logoColor=white" alt="Discord" /></a>
+  <a href="https://instagram.com/uff_thedifficulty"><img src="https://img.shields.io/badge/Instagram-@uff__thedifficulty-E4405F?style=flat-square&logo=instagram&logoColor=white" alt="Instagram" /></a>
+  <a href="mailto:inkeskdozing@gmail.com"><img src="https://img.shields.io/badge/Email-inkeskdozing@gmail.com-D14836?style=flat-square&logo=gmail&logoColor=white" alt="Email" /></a>
 </div>
 
 <br/>
