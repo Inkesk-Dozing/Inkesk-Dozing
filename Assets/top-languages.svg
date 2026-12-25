@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="495" height="190" viewBox="0 0 495 190" fill="none">
+  <defs>
+    <linearGradient id="bgGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#000000"/>
+      <stop offset="100%" stop-color="#441350"/>
+    </linearGradient>
+    <clipPath id="barClip">
+      <rect x="25" y="55" width="445" height="8" rx="4"/>
+    </clipPath>
+  </defs>
+  <rect width="495" height="190" rx="6" fill="url(#bgGrad)"/>
+  <text x="25" y="34" fill="#c56a90" font-family="Segoe UI, Ubuntu, sans-serif" font-size="18" font-weight="700">Most Used Languages</text>
+  <g clip-path="url(#barClip)">
+    <rect x="25.00" y="55" width="329.88" height="8" fill="#f34b7d" /><rect x="354.88" y="55" width="43.06" height="8" fill="#8b949e" /><rect x="397.94" y="55" width="29.25" height="8" fill="#3572A5" /><rect x="427.19" y="55" width="16.83" height="8" fill="#8b949e" /><rect x="444.03" y="55" width="14.96" height="8" fill="#555555" /><rect x="458.98" y="55" width="11.02" height="8" fill="#e34c26" />
+  </g>
+  <circle cx="30" cy="88" r="5" fill="#f34b7d" /><text x="43" y="92" fill="#ffffff" font-family="Segoe UI, Ubuntu, sans-serif" font-size="13" font-weight="500">C++ 68.55%</text><circle cx="260" cy="88" r="5" fill="#8b949e" /><text x="273" y="92" fill="#ffffff" font-family="Segoe UI, Ubuntu, sans-serif" font-size="13" font-weight="500">Mathematica 8.95%</text><circle cx="30" cy="116" r="5" fill="#3572A5" /><text x="43" y="120" fill="#ffffff" font-family="Segoe UI, Ubuntu, sans-serif" font-size="13" font-weight="500">Python 6.08%</text><circle cx="260" cy="116" r="5" fill="#8b949e" /><text x="273" y="120" fill="#ffffff" font-family="Segoe UI, Ubuntu, sans-serif" font-size="13" font-weight="500">C# 3.50%</text><circle cx="30" cy="144" r="5" fill="#555555" /><text x="43" y="148" fill="#ffffff" font-family="Segoe UI, Ubuntu, sans-serif" font-size="13" font-weight="500">C 3.11%</text><circle cx="260" cy="144" r="5" fill="#e34c26" /><text x="273" y="148" fill="#ffffff" font-family="Segoe UI, Ubuntu, sans-serif" font-size="13" font-weight="500">HTML 2.29%</text>
+</svg>
